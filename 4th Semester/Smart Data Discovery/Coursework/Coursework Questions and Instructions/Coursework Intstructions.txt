@@ -1,0 +1,31 @@
+Cover page 
+Table of Contents 
+Table of Tables
+1. Data Understanding:
+- Explain what this data is about.
+- Make a table mentioning below information:-
+ ||s.no||Column Name||Description||Data Type||
+ ||....||...........||...........||.........||
+
+2. Data Preparation
+- Write down the questions and ,
+- Take Screenshots of every executed code and explain what the 
+  output is about.
+
+3. Data Analysis
+- Note down the questions with executed code and explain what the output information holds
+
+4.  Data Exploration
+- Write down the python program according to the question and explain it
+  properly with mentioning proper labels in the graph.
+
+5. Statistical Testing
+- write down the python program according to the question and interpret what this output holds.
+
+6. Report Structure
+- Follow the another uploaded file which is about report style.
+
+7. Referencing
+- Follow the Havard Angilia (in case of research used for 
+the above questions)
+

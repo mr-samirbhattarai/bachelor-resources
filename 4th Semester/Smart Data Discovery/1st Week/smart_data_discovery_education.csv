@@ -1,0 +1,9 @@
+Student_ID,Age,Course_Enrolled,GPA,Attendance_Rate,Study_Hours_Per_Week,Final_Grade
+301,18,AI,3.8,90,15,A
+302,20,Data Science,3.5,85,12,B
+303,22,Cybersecurity,3.2,78,10,C
+304,19,AI,3.9,92,18,A
+305,21,Business Analytics,3.7,88,14,B
+306,23,Data Science,3.4,80,11,C
+307,20,Cybersecurity,3.1,75,9,D
+308,22,AI,3.6,87,13,B
