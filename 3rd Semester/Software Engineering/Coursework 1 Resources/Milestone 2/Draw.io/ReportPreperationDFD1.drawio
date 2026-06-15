@@ -1,0 +1,57 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="26.0.2">
+  <diagram name="Page-1" id="3W2x-iOa9E_Z0oJzzE17">
+    <mxGraphModel dx="875" dy="508" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h6-panK4tsMGsM135ATr-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="h6-panK4tsMGsM135ATr-1" target="h6-panK4tsMGsM135ATr-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="h6-panK4tsMGsM135ATr-1" target="h6-panK4tsMGsM135ATr-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-1" value="&lt;div&gt;9.1&lt;/div&gt;Generate Sales Report" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="331.17" y="265" width="68.83" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="h6-panK4tsMGsM135ATr-2" target="h6-panK4tsMGsM135ATr-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="h6-panK4tsMGsM135ATr-2" target="h6-panK4tsMGsM135ATr-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-2" value="9.2 Generate&amp;nbsp;&lt;div&gt;&lt;span style=&quot;text-wrap-mode: nowrap;&quot;&gt;Purchase&amp;nbsp;&lt;/span&gt;&lt;div&gt;Report&lt;/div&gt;&lt;/div&gt;" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="331.17" y="375" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-4" value="Admin" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="140" y="341" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-6" value="Sales" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" vertex="1" parent="1">
+          <mxGeometry x="540" y="287.5" width="70" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-8" value="Purchase" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="397.5" width="70" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-11" value="import sales data" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="410" y="277" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-12" value="import purchase data" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="395" y="385" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-16" value="Sales Report" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="210" y="293" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h6-panK4tsMGsM135ATr-17" value="Purchase Report" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="200" y="386" width="110" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

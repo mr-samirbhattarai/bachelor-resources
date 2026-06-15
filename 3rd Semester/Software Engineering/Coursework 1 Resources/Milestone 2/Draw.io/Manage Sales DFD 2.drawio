@@ -1,0 +1,114 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="26.0.2">
+  <diagram name="Page-1" id="BbKrIiLCYfqp1UQm3h1c">
+    <mxGraphModel dx="1000" dy="580" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XQvLHLspLSpTMuS942G3-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XQvLHLspLSpTMuS942G3-3" target="XQvLHLspLSpTMuS942G3-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="438.3" y="320" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="400" y="320" />
+              <mxPoint x="400" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XQvLHLspLSpTMuS942G3-3" target="XQvLHLspLSpTMuS942G3-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="300" />
+              <mxPoint x="580" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-3" value="&lt;div&gt;4.1&lt;/div&gt;&lt;div&gt;Collect Order Data&lt;/div&gt;" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="440" y="280" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XQvLHLspLSpTMuS942G3-4" target="XQvLHLspLSpTMuS942G3-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XQvLHLspLSpTMuS942G3-4" target="XQvLHLspLSpTMuS942G3-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-4" value="&lt;div&gt;4.2&lt;/div&gt;&lt;div&gt;Analysis the order data&lt;/div&gt;" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="602" y="280" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XQvLHLspLSpTMuS942G3-8" target="XQvLHLspLSpTMuS942G3-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="439.99893794610017" y="310.0476190476188" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="290" y="310" />
+              <mxPoint x="290" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-8" value="Employee" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="198.3" y="305" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-15" value="product details, order details" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="261.3" y="288" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-16" value="Sales record" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="313.3" y="310" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XQvLHLspLSpTMuS942G3-17" target="XQvLHLspLSpTMuS942G3-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="642" y="430" />
+              <mxPoint x="642" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XQvLHLspLSpTMuS942G3-17" target="XQvLHLspLSpTMuS942G3-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="550" />
+              <mxPoint x="590" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-17" value="&lt;div&gt;4.3&lt;/div&gt;&lt;div&gt;Generate sales record&lt;/div&gt;" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="602" y="525" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XQvLHLspLSpTMuS942G3-19" target="XQvLHLspLSpTMuS942G3-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-19" value="&lt;div&gt;4.4&lt;/div&gt;&lt;div&gt;Store Sales record&lt;/div&gt;" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="410" y="525" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XQvLHLspLSpTMuS942G3-48" target="XQvLHLspLSpTMuS942G3-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="469.48837209302326" y="450" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-28" value="Order details" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="417" y="380" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-29" value="Order details" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="507" y="277" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-31" value="filtered order and product data" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="533" y="410" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-32" value="sales record" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="607" y="418" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-35" value="Sales Record" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="510" y="525" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-40" value="Sales&amp;nbsp;" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" vertex="1" parent="1">
+          <mxGeometry x="240" y="545" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-44" value="Sales record" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="509" y="302" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-45" value="Sales record" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="318" y="531" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="XQvLHLspLSpTMuS942G3-48" value="Order" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" vertex="1" parent="1">
+          <mxGeometry x="440" y="460" width="60" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,193 @@
+INSERT ALL
+INTO Program(ID, Name, Duration_year, Fee) VALUES(1, 'BIT Multimedia', 4, 120000)
+INTO Program(ID, Name, Duration_year, Fee) VALUES(2, 'BIT Computing', 3, 800000)
+INTO Program(ID, Name, Duration_year, Fee) VALUES(3, 'BSc CSIT', 4, 630000)
+INTO Program(ID, Name, Duration_year, Fee) VALUES(4, 'BBA Traditional', 3, 790000)
+INTO Program(ID, Name, Duration_year, Fee) VALUES(5, 'BBA Digital', 4, 850000)
+INTO Program(ID, Name, Duration_year, Fee) VALUES(6, 'BCA', 4, 710000)
+INTO Program(ID, Name, Duration_year, Fee) VALUES(7, 'BIT OS', 2, 400000)
+INTO Program(ID, Name, Duration_year, Fee) VALUES(8, 'BSIT', 4, 910000)
+SELECT * FROM dual
+
+
+Student
+INSERT ALL
+INTO Student(ID, Name, Address, PhNo, Email, Enrollement, Program_ID) VALUES(1, 'John Deep', 'London', '4837849378', 'john.deep.self.edu', TO_DATE('2022/08/27', 'YYYY/MM/DD'), 1)
+INTO Student(ID, Name, Address, PhNo, Email, Enrollement, Program_ID) VALUES(2, 'Eve Hart', 'Amsterdam', '9287646828', 'eve. hart.self.edu', TO_DATE('2023/04/30', 'YYYY/MM/DD'), 2)
+INTO Student(ID, Name, Address, PhNo, Email, Enrollement, Program_ID) VALUES(3, 'Max Reed', 'Turin', '2846827764', 'max.reed.self.edu', TO_DATE('2022/11/29', 'YYYY/MM/DD'), 3)
+INTO Student(ID, Name, Address, PhNo, Email, Enrollement, Program_ID) VALUES(4, 'Alex Row', 'Dublin', '8867367184', 'alex.row.self.edu', TO_DATE('2022/02/06', 'YYYY/MM/DD'), 4)
+INTO Student(ID, Name, Address, PhNo, Email, Enrollement, Program_ID) VALUES(5, 'Ana Curz', 'Rome', '0564059701', 'ana.curz.self.edu', TO_DATE('2023/03/17', 'YYYY/MM/DD'), 5)
+INTO Student(ID, Name, Address, PhNo, Email, Enrollement, Program_ID) VALUES(6, 'Tom Berg', 'Milan', '6836547935', 'tom.berg.self.edu', TO_DATE('2024/01/05', 'YYYY/MM/DD'), 6)
+INTO Student(ID, Name, Address, PhNo, Email, Enrollement, Program_ID) VALUES(7, 'Maria Silva', 'Paris', '1099356584', 'maria.silva.self.edu', TO_DATE('2023/12/04', 'YYYY/MM/DD'), 7)
+INTO Student(ID, Name, Address, PhNo, Email, Enrollement, Program_ID) VALUES(8, 'Marko Smith', 'Berlin', '7628649365', 'marko.smith.self.edu', TO_DATE('2022/09/19', 'YYYY/MM/DD'), 8)
+SELECT * FROM dual
+
+
+Insert INTO Student(ID, Name, Address, PhNo, Email, Enrollement, Program_ID) VALUES(9, 'Harry Willo', 'Toronto', '4875987520', 'harry.willo.self.edu', TO_DATE('2023/02/29', 'YYYY/MM/DD'), 3);
+
+
+Module
+INSERT ALL
+INTO Module(ID, Name, Credit) VALUES(101, 'Programming', 30)
+INTO Module(ID, Name, Credit) VALUES(102, 'Database', 30)
+INTO Module(ID, Name, Credit) VALUES(103, 'Operating System', 25)
+INTO Module(ID, Name, Credit) VALUES(104, 'Engineering', 60)
+INTO Module(ID, Name, Credit) VALUES(105, 'Finance', 45)
+INTO Module(ID, Name, Credit) VALUES(106, 'Accounting', 30)
+INTO Module(ID, Name, Credit) VALUES(107, 'Artificial Intelligence', 15)
+INTO Module(ID, Name, Credit) VALUES(108, 'Digital Marketing', 10)
+SELECT * FROM dual
+
+Teacher
+INSERT ALL
+INTO Teacher(ID, Name,Address, PhNo, Email) VALUES(501, 'Anna Lee', 'Moscow', '5678483675', 'anna.lee.self.edu')
+INTO Teacher(ID, Name,Address, PhNo, Email) VALUES(502, 'Mark Brown', 'Rome', '9867514123', 'mark.brown.self.edu')
+INTO Teacher(ID, Name,Address, PhNo, Email) VALUES(503, 'James Hil', 'Dublin', '7098274789', 'james.jil.self.edu')
+INTO Teacher(ID, Name,Address, PhNo, Email) VALUES(504, 'Peter Ward', 'Sydney', '2283675983', 'peter.ward.self.edu')
+INTO Teacher(ID, Name,Address, PhNo, Email) VALUES(505, 'Daniel Clarke', 'London', '8976488374', 'daniel.clarke.self.edu')
+INTO Teacher(ID, Name,Address, PhNo, Email) VALUES(506, 'Sarah White', 'New York', '5928349827', 'sarah.white.self.edu')
+INTO Teacher(ID, Name,Address, PhNo, Email) VALUES(507, 'Rachel Adams', 'Chicago', '2538465836', 'rachel.adams.self.edu')
+INTO Teacher(ID, Name,Address, PhNo, Email) VALUES(508, 'Michael Ross', 'New Delhi', '9274647394', 'michael.ross.self.edu')
+SELECT * FROM dual
+
+Modules_Leader
+INSERT ALL
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(101, 505)
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(102, 504)
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(103, 508)
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(104, 502)
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(105, 506)
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(106, 501)
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(107, 503)
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(108, 507)
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(108, 501)
+INTO Modules_Leader(Module_ID, Teacher_ID) VALUES(107, 502)
+SELECT * FROM dual
+
+Course
+INSERT ALL
+INTO Course (Program_ID, Module_ID) VALUES(1, 107)
+INTO Course (Program_ID, Module_ID) VALUES(1, 103)
+INTO Course (Program_ID, Module_ID) VALUES(2, 101)
+INTO Course (Program_ID, Module_ID) VALUES(2, 102)
+INTO Course (Program_ID, Module_ID) VALUES(3, 101)
+INTO Course (Program_ID, Module_ID) VALUES(3, 102)
+INTO Course (Program_ID, Module_ID) VALUES(3, 104)
+INTO Course (Program_ID, Module_ID) VALUES(4, 105)
+INTO Course (Program_ID, Module_ID) VALUES(4, 106)
+INTO Course (Program_ID, Module_ID) VALUES(5, 105)
+INTO Course (Program_ID, Module_ID) VALUES(5, 108)
+INTO Course (Program_ID, Module_ID) VALUES(6, 102)
+INTO Course (Program_ID, Module_ID) VALUES(6, 104)
+INTO Course (Program_ID, Module_ID) VALUES(7, 103)
+INTO Course (Program_ID, Module_ID) VALUES(7, 107)
+INTO Course (Program_ID, Module_ID) VALUES(8, 104)
+INTO Course (Program_ID, Module_ID) VALUES(8, 103)
+INTO Course (Program_ID, Module_ID) VALUES(8, 101)
+SELECT * FROM dual
+
+Assessment
+INSERT ALL
+INTO Assessment(ID, Title, Weightage, Deadline, Issued_Date, Module_ID) VALUES(1, 'Group Coursework', 20, TO_DATE('2025/01/23', 'YYYY/MM/DD'), TO_DATE('2024/12/19', 'YYYY/MM/DD'), 102)
+INTO Assessment(ID, Title, Weightage, Deadline, Issued_Date, Module_ID) VALUES(2, 'Individual Coursework', 60, TO_DATE('2024/12/02', 'YYYY/MM/DD'), TO_DATE('2023/11/14', 'YYYY/MM/DD'), 107)
+INTO Assessment(ID, Title, Weightage, Deadline, Issued_Date, Module_ID) VALUES(3, 'Log', 15, TO_DATE('2024/08/12', 'YYYY/MM/DD'), TO_DATE('2024/07/30', 'YYYY/MM/DD'), 104)
+INTO Assessment(ID, Title, Weightage, Deadline, Issued_Date, Module_ID) VALUES(4, 'Research Work', 10, TO_DATE('2025/01/05', 'YYYY/MM/DD'), TO_DATE('2024/12/24', 'YYYY/MM/DD'), 101)
+INTO Assessment(ID, Title, Weightage, Deadline, Issued_Date, Module_ID) VALUES(5, 'Project Report', 25, TO_DATE('2024/12/19', 'YYYY/MM/DD'), TO_DATE('2024/11/14', 'YYYY/MM/DD'), 103)
+INTO Assessment(ID, Title, Weightage, Deadline, Issued_Date, Module_ID) VALUES(6, 'Individual Coursework', 45, TO_DATE('2023/07/17', 'YYYY/MM/DD'), TO_DATE('2023/06/12', 'YYYY/MM/DD'), 108)
+INTO Assessment(ID, Title, Weightage, Deadline, Issued_Date, Module_ID) VALUES(7, 'Log', 10, TO_DATE('2024/01/21', 'YYYY/MM/DD'), TO_DATE('2023/12/29', 'YYYY/MM/DD'), 105)
+INTO Assessment(ID, Title, Weightage, Deadline, Issued_Date, Module_ID) VALUES(8, 'Log Report', 15, TO_DATE('2025/01/09', 'YYYY/MM/DD'), TO_DATE('2024/11/29’, 'YYYY/MM/DD'), 106)
+INTO Assessment(ID, Title, Weightage, Deadline, Issued_Date, Module_ID) VALUES(9, 'Group Coursework', 40, TO_DATE('2024/04/16', 'YYYY/MM/DD'), TO_DATE('2024/02/04', 'YYYY/MM/DD'), 105)
+SELECT * FROM dual
+
+
+Submission
+INSERT ALL
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(1, 5, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(2, 4, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(2, 1, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(3, 4, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(3, 1, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(3, 3, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(4, 7, 'NotSubmitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(4, 9, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(5, 6, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(6, 1, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(6, 3, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(7, 8, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(7, 2, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(8, 4, 'Submitted')
+INTO Submission(Student_ID, Assessment_ID, Status) VALUES(8, 5, 'Submitted')
+SELECT * FROM dual
+
+INSERT INTO Submission(Student_ID, Assessment_ID, Status) VALUES(9, 4, 'Submitted')
+
+
+Ressources
+INSERT ALL
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(1, 'Lecture', 'Pdf', 1,  101)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(2, 'Tutorial', 'Word File', 1,  101)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(4, 'Lecture', 'Pdf', 1,  102)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(5, 'Tutorial', 'Word File', 1,  102)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(6, 'Lecture', 'Word File', 1,  103)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(7, 'Tutorial', 'Word File’, 1,  103)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(8, 'Lab', 'Pdf', 1,  103)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(9, 'Tutorial', 'Word File', 1,  104)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(10, 'Lab', 'Video', 1,  104)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(11, 'Lecture', 'Pdf', 1,  105)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(12, 'Tutorial', 'Word File', 1,  105)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(13, 'Lecture', 'Pdf', 1,  106)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(14, 'Lab', 'Pdf', 1,  106)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(15, 'Lecture', 'Word File', 1,  107)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(16, 'Lab', 'Video', 1,  107)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(17, 'Lecture', 'Pdf', 1,  108)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(18, 'Tutorial', 'Word File', 1,  108)
+INTO Resources(ID, Title, Type, Duration, Module_ID) VALUES(19, 'Lab', 'Pdf', 1,  108)
+SELECT * FROM dual
+
+
+Result
+INSERT ALL
+INTO Result(ID, Marks, Grade, Student_ID) VALUES(1, 72, 'A', 1)
+INTO Result(ID, Marks, Grade, Student_ID) VALUES(2, 42, 'D', 2)
+INTO Result(ID, Marks, Grade, Student_ID) VALUES(3, 67, 'B', 3)
+INTO Result(ID, Marks, Grade, Student_ID) VALUES(4, 78, 'A', 4)
+INTO Result(ID, Marks, Grade, Student_ID) VALUES(5, 59, 'C', 5)
+INTO Result(ID, Marks, Grade, Student_ID) VALUES(6, 50, 'C', 6)
+INTO Result(ID, Marks, Grade, Student_ID) VALUES(7, 68, 'B', 7)
+INTO Result(ID, Marks, Grade, Student_ID) VALUES(8, 70, 'A', 8)
+SELECT * FROM dual
+
+INSERT INTO Result(ID, Marks, Grade, Student_ID) VALUES(9, 73, 'A', 9)
+
+Module_Result
+INSERT ALL
+INTO Module_Result(Module_ID, Result_ID) VALUES(103,1)
+INTO Module_Result(Module_ID, Result_ID) VALUES(102,2)
+INTO Module_Result(Module_ID, Result_ID) VALUES(101,3)
+INTO Module_Result(Module_ID, Result_ID) VALUES(106,4)
+INTO Module_Result(Module_ID, Result_ID) VALUES(108,5)
+INTO Module_Result(Module_ID, Result_ID) VALUES(104,6)
+INTO Module_Result(Module_ID, Result_ID) VALUES(107,7)
+INTO Module_Result(Module_ID, Result_ID) VALUES(103,8)
+SELECT * FROM dual
+
+Announcement
+INSERT ALL 
+INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(1, 'Extra Class', TO_DATE('2023/12/24', 'YYYY/MM/DD'), 501)
+INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(2, 'Exam Notice', TO_DATE('2024/02/18', 'YYYY/MM/DD'), 502)
+INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(3, 'Research Notice', TO_DATE('2024/05/18', 'YYYY/MM/DD'), 503)
+INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(4, 'No Class', TO_DATE('2024/05/21', 'YYYY/MM/DD'), 504)
+INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(5, 'Field Visit', TO_DATE('2024/05/29', 'YYYY/MM/DD'), 505)
+INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(6, 'Practical Test', TO_DATE('2024/06/29', 'YYYY/MM/DD'), 506)
+INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(7, 'Proposal Date', TO_DATE('2024/06/25', 'YYYY/MM/DD'), 507)
+INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(8, 'Deadline Postponed', TO_DATE('2024/07/19', 'YYYY/MM/DD'), 508)
+INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(9, 'Class Timing', TO_DATE('2024/11/01', 'YYYY/MM/DD'), 503)
+SELECT * FROM dual
+
+
+INSERT INTO Announcement(ID, Topic, Announce_Date, Teacher_ID) VALUES(10, 'Exam Notic', TO_DATE('2024/05/10', 'YYYY/MM/DD'), 503)
+
+
+
+
+

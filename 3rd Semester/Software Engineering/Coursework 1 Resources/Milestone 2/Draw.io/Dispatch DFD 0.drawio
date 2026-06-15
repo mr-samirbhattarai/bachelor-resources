@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="26.0.2">
+  <diagram name="Page-1" id="-Bjyjs8vd1EEuOVHAsn2">
+    <mxGraphModel dx="724" dy="420" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ipPQ3CRPa-rMpNioC3b6-1" value="Employee" style="html=1;dashed=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="70" y="360" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ipPQ3CRPa-rMpNioC3b6-2" value="Dispatch Order" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" parent="1" vertex="1">
+          <mxGeometry x="280" y="345" width="90" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="ipPQ3CRPa-rMpNioC3b6-3" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="380.18" as="sourcePoint" />
+            <mxPoint x="280" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ipPQ3CRPa-rMpNioC3b6-4" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.998;entryY=0.397;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="280.2" y="390.15" as="sourcePoint" />
+            <mxPoint x="169.99999999999994" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ipPQ3CRPa-rMpNioC3b6-5" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;order details,&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;delivery details&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="180" y="346" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ipPQ3CRPa-rMpNioC3b6-6" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;dispatch details&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="175" y="384" width="90" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
