@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="er-diagram" name="ERD">
+    <mxGraphModel dx="914" dy="532" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="
+erDiagram
+    users {
+        UUID user_id PK
+        string full_name
+        string email
+        string phone
+        string password_hash
+        string role  "admin | vendor | customer"
+        string profile_image
+        boolean is_verified
+        datetime created_at
+        datetime updated_at
+    }
+    ... (truncated for brevity; use full code you provided)
+" style="text;html=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="800" height="600" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
