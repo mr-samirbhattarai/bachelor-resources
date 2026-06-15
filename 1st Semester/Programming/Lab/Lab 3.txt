@@ -1,0 +1,79 @@
+
+public class Week3
+{   
+    // This is the entry point of java project
+  public static void main(String[] args){
+      
+      int num; // Declare a variable
+      num = 2; // Initilaize the variable num
+      int number = 1;// Declare and Initalize a varibale number1
+      
+      num = 2;
+      num = 2 +1 ; // is same to num =  num + 1;
+      System.out.println(num);
+      
+      num = 2;
+      num = num+1;
+      System.out.println(num);
+      
+      
+      num = 2;
+      num++;  // num ++ i same to num = num +1 or num += 1;
+      System.out.println(num);
+      
+      
+      num = 2;
+      ++num;  //  ++num i same to num = num +1 or num += 1;
+      System.out.println(num);
+      
+      // Here is a catch. The following code doesn't provide same result.....Why??
+      num = 2;
+      System.out.println(num++);// Post increment  - Prints 2
+      num = 2;
+      System.out.println(++num);// Pre increment - Prints 3
+      
+      /*
+       * post increment increase the value of the varibale after using it in expression
+       * ie. it first prints the value of variable and then increase the value of variable by 1.
+       * 
+       * pre increment increase the value of the variable before using it in expression.
+       * ie.  it first increase the value of num and then print it
+       */
+      
+      num = 2;
+      System.out.println(num++);// Post increment  - Prints 2
+      System.out.println(num);// prints 3
+      num = 2;
+      System.out.println(++num);// Pre increment - Prints 3
+      System.out.println(num); // prints 3
+      
+      // If you didn't understand this please check the above comments for idea.
+      
+      int a = 10;
+      System.out.println(a+1); // prints 11, as addition takes place in here (10+1 = 11)
+      System.out.println(a); // prints 10, as above code doesn't change or assign new value to a 
+      System.out.println(a = a+1); // prints 11 same as above but, it also assigns new value 11 to the variable a..
+      // So the new value of a will be 11.
+      System.out.println(a); // Prints 11, as above code changed the value fo a to 11.
+      
+      
+      
+      /*
+       * Lets get some idea on logical operator
+       *  = : Single equals to sign is used to assign value to the varibale.
+       *  == : Double equals to sign is used to compare variables.
+       */
+      
+      
+      int num1 = 10;
+      System.out.println(num1 = 20);// prints 20: This assigns 20 to the variable, num1
+      System.out.println(num1 == 20); // prints true: As this compares if num1's value is equal to 20 or not?
+      
+      // Did you get it? If not please make sure you try it again and then raise your questions on lab or tutorial class.
+      // Happy Coding !!
+      
+      
+      
+      
+  }
+}

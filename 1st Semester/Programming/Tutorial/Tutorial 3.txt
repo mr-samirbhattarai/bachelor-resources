@@ -1,0 +1,19 @@
+
+public class ControlStatement
+{
+   public static void main(String[] args){
+       String food = "pizza";
+       
+  
+       if(food == "momo"){
+           System.out.println("Chicken Momo, Buff Momo, Veg Momo");
+       }else if(food =="burger"){
+           System.out.println("Chicken Burger");
+       } else if (food == "pasta"){
+           System.out.println("Chicken Pasta, Bolognese ");
+       }
+       else{
+           System.out.println("Final option is pizza");
+       }
+   }
+}

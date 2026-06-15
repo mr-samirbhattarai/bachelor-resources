@@ -1,0 +1,363 @@
+
+public class Test
+{
+    /**
+     * I do have some sections with change here - Please change just the position not the value ok - I just hardcoded them.
+     * If any error is shown in this file just leave it don't try to modify it else it will take your most of the precious time...
+     */
+
+    // String dateOfBirth,
+    // String studentName, 
+    // int courseDuration, 
+    // double tuitionFee
+    static Student studentSample1 = new Student("2000-10-10", "tester", 2, 10);
+
+    // int enrollmentID,
+    // String dateOfBirth, 
+    // String courseName,
+    // String studentName,
+    // String dateOfEnrollment,
+    // int courseDuration, 
+    // double tuitionFee,
+    // int numOfModules,
+    // int numOfCreditHours,
+    // double daysPresent
+
+    // Change Here
+    static Regular regularSample1 = new Regular(1, "2000-10-10","programming", "tester", "2018-10-10", 2, 10, 4, 24, 30);
+    static Regular regularSample2 = new Regular(0, "2000-10-10",null, "tester", "2018-10-10", 2, 10, 4, 24, 30);
+
+    // int enrollmentID,
+    // String courseName,
+    // String dateOfEnrollment,
+    // String dateOfBirth, 
+    // String studentName,
+    // int courseDuration, 
+    // double tuitionFee,
+    // int numOfRemainingModules,
+    // int numOfMonthsAttended,
+    // String dateOfDropout
+
+    // Change Here
+    static Dropout dropoutSample1 = new Dropout(1, "programming", "2018-10-10", "2000-10-10","tester",  2, 10, 1, 2, "2000-12-10");
+    static Dropout dropoutSample2 = new Dropout(1, "programming", "2018-10-10", "2000-10-10","tester",  2, 10, 1, 1, "2000-12-10");
+
+    public static void main(String[] args){
+        checkStudentConstructor();
+        checkRegularConstructor();
+        checkDropOutConstructor();
+
+    }
+
+
+    public static void checkStudentConstructor(){
+        //Change this According to my pattern dateOfBirth,studentName,courseDuration,tuitionFee
+        // Change Here
+        Student student = studentSample1;
+        System.out.println("====================================================");
+        System.out.println("Test 1: Student Constructor");
+        if(student.getDateOfBirth() != "2000-10-10"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized date of birth or returned dateOfBirth from getDateofBirth()");
+        }else if(student.getStudentName() != "tester"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized student name or or returned studentName from getStudentName()");
+        } else if((int)student.getCourseDuration() != 2){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized course duration or or returned courseDuration from getCourseDuration()");
+        } else if((int)student.getTuitionFee() != 10){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Tuition Fee or or returned tuitionFee from getTuitionFee()");
+        } else if(student.getCourseName() != ""){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized courseName to emptystring or or returned courseName from getCourseName()");
+        } else if(student.getDateOfEnrollment() != ""){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized dateOfEnrollment to emptystring or or returned dateOfEnrollment from getDateOfEnrollment()");
+        } else if(student.getEnrollmentID() != 0){
+            System.out.println("Check if you have initialized enrollmentID to emptystring or or returned enrollmentID from getEnrollmentID()");
+
+        }
+        else{
+            System.out.println("Passed");
+        }
+
+        System.out.println("====================================================");
+    }
+
+    public static void checkRegularConstructor(){
+
+        System.out.println("====================================================");
+        Regular regular = regularSample1;
+        System.out.println("Test 2: Regular Constructor");
+        if((int)regular.getNumOfModules() != 4){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized num of modules or returned numOfModules from getNumOfModules()");
+        }else if((int)regular.getNumOfCreditHours() != 24){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Num Of Credit Hours or returned numOfCreditHours from getNumOfCreditHours()");
+        } else if((int)regular.getDaysPresent() != 30){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Days present or returned DaysPresent from getDaysPresent()");
+        } 
+        if(regular.getDateOfBirth() != "2000-10-10"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized date of birth or returned dateOfBirth from getDateofBirth()");
+        }else if(regular.getStudentName() != "tester"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized student name or or returned studentName from getStudentName()");
+        } else if((int)regular.getCourseDuration() != 2){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized course duration or or returned courseDuration from getCourseDuration()");
+        } else if((int)regular.getTuitionFee() != 10){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Tuition Fee or or returned tuitionFee from getTuitionFee()");
+        } else if(regular.getCourseName() != "programming"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized courseName to emptystring or or returned courseName from getCourseName()");
+        } else if(regular.getDateOfEnrollment() != "2018-10-10"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized dateOfEnrollment to emptystring or or returned dateOfEnrollment from getDateOfEnrollment()");
+        } else if(regular.getEnrollmentID() != 1){
+            System.out.println("Check if you have initialized enrollmentID to emptystring or or returned enrollmentID from getEnrollmentID()");
+        }
+        else{
+            System.out.println("Passed");
+
+            System.out.println("====================================================");
+            checkPresentPercentage(regular);
+
+        }
+
+        System.out.println("====================================================");
+    }
+
+    public static void checkPresentPercentage(Regular regular){
+
+        System.out.println("====================================================");
+        String presentPercentage = regular.presentPercentage(57)+"";
+        System.out.println("Test case 3.1: present days = 57 courseduration = 2 months");
+        if(presentPercentage.equals("A") && regular.getIsGrantedScholarship()){
+            System.out.println("Passed");
+        }else{
+            System.out.println("Failed: Make sure to check the present Percentage method");
+        }
+
+        presentPercentage = regular.presentPercentage(2)+"";
+        System.out.println("Test case 3.2: present days = 2 courseduration = 2 months");
+        if(presentPercentage.equals("E") && !regular.getIsGrantedScholarship()){
+            System.out.println("Passed");
+        }else{
+            System.out.println("Failed: Make sure to check the present Percentage method");
+        }
+
+        presentPercentage = regular.presentPercentage(-10)+"";
+        System.out.println("Test case 3.3: present days = -10 courseduration = 2 months (A message is required)");
+        if((presentPercentage.equals("") || presentPercentage.equals(" "))  && !regular.getIsGrantedScholarship()){
+            System.out.println("Passed");
+        }else{
+            System.out.println("Failed: Make sure to check the present Percentage method");
+        }
+
+        presentPercentage = regular.presentPercentage(100)+"";
+        System.out.println("Test case 3.4: present days = 100 courseduration = 2 months (A message is required)");
+        if((presentPercentage.equals("") || presentPercentage.equals(" "))  && !regular.getIsGrantedScholarship()){
+            System.out.println("Passed");
+        }else{
+            System.out.println("Failed: Make sure to check the present Percentage method");
+        }
+
+        System.out.println("====================================================");
+
+    }
+
+    public static void checkDropOutConstructor(){
+
+        System.out.println("====================================================");
+        Dropout dropout = dropoutSample1;
+        System.out.println("Test 4: Drop out constructor");
+        if((int)dropout.getNumOfRemainingModules() != 1){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized num of remaining modules or returned numOfRemainingModules from getNumOfRemainingModules()");
+        }else if((int)dropout.getNumOfMonthsAttended() != 2){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Num Of Months attended or returned numOfMonthsAttended from getNumOfMonthsAttended()");
+        } else if(dropout.getDateOfDropout() != "2000-12-10"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Date Of Dropout or returned dateOfDropout from getDateOfDropout()");
+        } 
+        if(dropout.getDateOfBirth() != "2000-10-10"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized date of birth or returned dateOfBirth from getDateofBirth()");
+        }else if(dropout.getStudentName() != "tester"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized student name or or returned studentName from getStudentName()");
+        } else if((int)dropout.getCourseDuration() != 2){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized course duration or or returned courseDuration from getCourseDuration()");
+        } else if((int)dropout.getTuitionFee() != 10){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Tuition Fee or or returned tuitionFee from getTuitionFee()");
+        } else if(dropout.getCourseName() != "programming"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized courseName to emptystring or or returned courseName from getCourseName()");
+        } else if(dropout.getDateOfEnrollment() != "2018-10-10"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized dateOfEnrollment to emptystring or or returned dateOfEnrollment from getDateOfEnrollment()");
+        } else if(dropout.getEnrollmentID() != 1){
+            System.out.println("Check if you have initialized enrollmentID to emptystring or or returned enrollmentID from getEnrollmentID()");
+        }
+        else{
+            System.out.println("Passed");
+
+            System.out.println("====================================================");
+            checkBillsPayable(dropout);
+        }
+
+        System.out.println("====================================================");
+    }
+
+    public static void checkBillsPayable(Dropout dropout){
+
+        System.out.println("====================================================");
+        System.out.println("Test case 5: Bills Payable");
+        dropout.billsPayable();
+
+        System.out.println("Test case 5.1: num of months attended = 2 courseduration = 2 months");
+        if(dropout.getHasPaid()){
+            System.out.println("Passed");
+        }else{
+            System.out.println("Failed: Make sure to check the billspayable method");
+        }
+
+        Dropout dropout2 = dropoutSample2;
+        dropout2.billsPayable();
+        System.out.println("Test case 5.2: num of months attended = 1 courseduration = 2 months");
+        if(!dropout2.getHasPaid()){
+            System.out.println("Passed");
+        }else{
+            System.out.println("Failed: Make sure to check the billspayable method");
+            System.out.println("You can just add else hasPaid = false; (in case)");
+        }
+
+        System.out.println("====================================================");
+        checkRemoveStudent(dropout, dropout2);
+    }
+
+    public static void checkRemoveStudent(Dropout hasAlreadyPaidDO, Dropout dropout){
+
+        System.out.println("====================================================");
+        hasAlreadyPaidDO.removeStudent();
+
+        System.out.println("Test 6: Remove Student");
+        System.out.println("Test 6.1: When hasPaid is true (A message is required)");
+        if((int)hasAlreadyPaidDO.getNumOfRemainingModules() != 0){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized num of remaining modules or returned numOfRemainingModules from getNumOfRemainingModules()");
+        }else if((int)hasAlreadyPaidDO.getNumOfMonthsAttended() != 0){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Num Of Months attended or returned numOfMonthsAttended from getNumOfMonthsAttended()");
+        } else if(hasAlreadyPaidDO.getDateOfDropout() != ""){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Date Of Dropout or returned dateOfDropout from getDateOfDropout()");
+        } else if(hasAlreadyPaidDO.getRemainingAmount() != 0){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Remaining Amount or returned remainingAmount from getRemainingAmount()");
+        } 
+        if(hasAlreadyPaidDO.getDateOfBirth() != ""){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized date of birth or returned dateOfBirth from getDateofBirth()");
+        }else if(hasAlreadyPaidDO.getStudentName() != ""){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized student name or or returned studentName from getStudentName()");
+        } else if((int)hasAlreadyPaidDO.getCourseDuration() != 0){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized course duration or or returned courseDuration from getCourseDuration()");
+        } else if((int)hasAlreadyPaidDO.getTuitionFee() != 0){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Tuition Fee or or returned tuitionFee from getTuitionFee()");
+        } else if(hasAlreadyPaidDO.getCourseName() != ""){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized courseName to emptystring or or returned courseName from getCourseName()");
+        } else if(hasAlreadyPaidDO.getDateOfEnrollment() != ""){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized dateOfEnrollment to emptystring or or returned dateOfEnrollment from getDateOfEnrollment()");
+        } else if(hasAlreadyPaidDO.getEnrollmentID() != 0){
+            System.out.println("Check if you have initialized enrollmentID to emptystring or or returned enrollmentID from getEnrollmentID()");
+        }
+        else{
+            System.out.println("Passed");
+        }
+
+        System.out.println("====================================================");
+
+        dropout.removeStudent();
+        System.out.println("Test 6.2: When hasPaid is false (A message is required)");
+        if((int)dropout.getNumOfRemainingModules() != 1){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized num of remaining modules or returned numOfRemainingModules from getNumOfRemainingModules()");
+        }else if((int)dropout.getNumOfMonthsAttended() != 1){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Num Of Months attended or returned numOfMonthsAttended from getNumOfMonthsAttended()");
+        } else if(dropout.getDateOfDropout() != "2000-12-10"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Date Of Dropout or returned dateOfDropout from getDateOfDropout()");
+        } 
+        if(dropout.getDateOfBirth() != "2000-10-10"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized date of birth or returned dateOfBirth from getDateofBirth()");
+        }else if(dropout.getStudentName() != "tester"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized student name or or returned studentName from getStudentName()");
+        } else if((int)dropout.getCourseDuration() != 2){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized course duration or or returned courseDuration from getCourseDuration()");
+        } else if((int)dropout.getTuitionFee() != 10){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized Tuition Fee or or returned tuitionFee from getTuitionFee()");
+        } else if(dropout.getCourseName() != "programming"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized courseName to emptystring or or returned courseName from getCourseName()");
+        } else if(dropout.getDateOfEnrollment() != "2018-10-10"){
+            System.out.println("Failed");
+            System.out.println("Check if you have initialized dateOfEnrollment to emptystring or or returned dateOfEnrollment from getDateOfEnrollment()");
+        } else if(dropout.getEnrollmentID() != 1){
+            System.out.println("Check if you have initialized enrollmentID to emptystring or or returned enrollmentID from getEnrollmentID()");
+        }
+        else{
+            System.out.println("Passed");
+        }
+
+        System.out.println("====================================================");
+        checkData(hasAlreadyPaidDO, dropout);
+    }
+
+    public static void checkData(Dropout removed, Dropout nonRemoved){
+
+        System.out.println("====================================================");
+        System.out.println("Test 7: Self Check - Display Method");
+        System.out.println("When all data are correct: Regular (A proper message is required)");
+        // Change Here
+        Regular regular = regularSample1;
+        regular.display();
+
+        System.out.println("====================================================");
+
+        System.out.println("When some data are incorrect (enrollmentId and courseName): Regular (A error message is required)");
+        // Change Here
+        regular = regularSample2;
+        regular.display();
+
+        System.out.println("====================================================");
+
+        System.out.println("When no data is removed: Dropout (A message with proper data is required)");
+        nonRemoved.display();
+
+        System.out.println("====================================================");
+        System.out.println("When data is removed: Dropout (A message with empty/error data is required)");
+        removed.display();
+
+        System.out.println("====================================================");
+    }
+
+}

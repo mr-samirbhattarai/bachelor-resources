@@ -1,0 +1,531 @@
+1.
+/**
+ * This is a  description of class LoopAssignment1
+ * Its all About Area of rectangle, square and circle using their respective formula
+ * Input is taken from the user and the area is displayed
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+import java.util.Scanner; //importing  class Scanner from java util package
+
+public class LoopAssignment1 //creating class LoopAssignment1
+{
+    public static void main(String[] args){ //main method
+        
+        Scanner input=new Scanner (System.in); // creating Scanner class object to take input from user 
+            
+        
+        
+            // Rectangle
+            System.out.println("Rectangle"); //pritns Rectangle
+            
+            System.out.println("Enter Length: "); //taking input(length) from user 
+            double l=input.nextDouble();    
+            
+            System.out.println("Enter Breadth: "); //taking input(breadth) from user
+            double b=input.nextDouble();
+            
+            
+            System.out.println("Area of Rectangle: "+(l*b)); //this print area of rectangle using the formula 
+            
+            
+            // Square
+            System.out.println("Square"); //prints Square
+            
+            System.out.println("Enter Length: "); //taking input(length) from user
+            l =input.nextDouble();
+            
+             
+            System.out.println("Area of Square: "+(l*l)); //this print area of square using the formula
+            
+            
+            
+            // Circle
+            double pi=3.14; // declaring and initillizing value for variable pi which is 3.14
+            
+            System.out.println("Circle"); //prints Cicle
+            
+            System.out.println("Enter radius: "); //taking input(radius) from user
+            double r= input.nextDouble();
+            
+            System.out.println("Area of Circle: "+(pi*r*r)); //this print area of square using the formula
+        
+    }
+}
+
+
+
+
+
+
+
+2.
+/**
+ * This is a  description of class LoopAssignment2
+ * Its all About calculating the sum of two numbers
+ * Input is taken from the user and their sum is displayed
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+import java.util.Scanner; //importing  class Scanner from java util package
+    
+public class LoopAssignment2 //creating class LoopAssignment2
+{
+    public static void main(String[] args){ //main method
+        
+        Scanner input= new Scanner(System.in); // creating Scanner class object to take input from user  
+        
+        System.out.println("Enter first number: "); //taking input from user
+        int a = input.nextInt();
+        
+        System.out.println("Enter second number: "); //taking input from user
+        int b = input.nextInt();
+        
+        System.out.println("The sum is "+ (a+b)); //this prints sum according to input form user
+    }
+    
+}
+
+
+
+
+
+
+
+3.
+/**
+ * This is a  description of class LoopAssignment3
+ * Its all About calculating the amount of electricity bill using applied condition 
+ * Unit of electricity consumer is taken from the user and the total amount is displayed
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+
+import java.util.Scanner; // importing  class Scanner from java util package
+
+public class LoopAssignment3{  //creating class LoopAssignment3
+
+    public static void main(String[] args){ //main method
+        
+        Scanner input=new Scanner(System.in); // creating Scanner class object to take input from user 
+        
+        // Taking input from user
+        System.out.println("Enter the unit of electricity:");
+        double units=input.nextDouble();
+        
+        double price; // declaring variable 
+        double total_price; // declaring variable 
+        
+        // using if conditing to identify suitable condition
+        if(units<=50){
+            price=units * 0.50;  // calculate amount for unitequal or  less than 50
+        }
+        else if(units<=150){
+            price = 50 * 0.50 + (units - 50) * 0.80; // calaualte amount for unit equal or less than 150
+        }
+        else if(units<=250){
+            price=50 * 0.50 + 100 * 0.80 + (units - 150) * 1.30; // calaualte amount for unit equal or less than 250
+        }
+        else{
+            price=50 * 0.50 + 100 * 0.80 + 100 * 1.30 + (units - 250) * 1.70; // calaualte amount for unit greater than 250
+        }
+        total_price=(price*0.2)+price; // calculating total price 
+        System.out.println("Electricity bill is "+total_price); //this prints electricity bill including surcharges
+    }
+}
+
+
+
+
+
+
+4.
+/**
+ * This is a  description of class LoopAssignment4
+ * Its all About whether a triangle is equilateral, scalene, or isosceles triangle
+ * In this program, length of three side of triangle is taken from the user and accordingly the type of triangle is displayed
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+
+import java.util.Scanner; //importing  class Scanner from java util package
+public class LoopAssignment4 //creating class LoopAssignment1
+{
+    public static void main(String[] args){ //main method
+        
+        Scanner input= new Scanner(System.in); // creating Scanner class object to take input from user 
+        
+        System.out.println("Enter the length of three sides"); //this prints Enter the length of three sides
+        
+        // taking input, length of first side of triangle from user
+        System.out.println("Enter length of first side:");
+        double a = input.nextDouble();
+        
+        // taking input, length of second side of triangle from user
+        System.out.println("Enter length of second side:");
+        double b = input.nextDouble();
+        
+        // taking input, length of third side of triangle from user
+        System.out.println("Enter length of third side:");
+        double c = input.nextDouble();
+        
+        //using if else if condition to check for suitable condition
+        if(a==b && b==c ){ //if all sides a, b and c are equal
+            System.out.println("Equilateral Triangle"); // prints equilateral triangle 
+        }
+        else if ((a==b && b!=c)||(b==c && a!=c ) ||(a==c && a!=b)){  //if any two sides are equal 
+            System.out.println("Isosceles Triangle"); //prints isosceles triangle
+        }
+        else if (a!=b && b!=c){  // if no sides are equal
+            System.out.println("Scalene Triangle"); //prints scalene triangle
+        }
+    }
+}
+
+
+
+
+
+
+5.
+/**
+ * This is a  description of class LoopAssignment5
+ * Its all About printing the first 10 positive odd integers
+ * in thos program while loop is used
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+public class LoopAssignment5 //creating class LoopAssignment5
+{
+    public static void main(String[] args){ //main method
+        
+        int i=1; //declaring and initiallizing variable 
+        
+        //using while loop to check suitable condition
+        while(i<10){ //condition when i is less than 10
+            System.out.println(i); //prints the value of i
+            i+=2; // increament by 2
+        }
+    }
+}
+
+
+
+
+
+
+6.
+/**
+ * This is a  description of class LoopAssignment6
+ * Its all About determining the grade of student 
+ * Marks obtained by student is taken as input ans the grade is displayed 
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+import java.util.Scanner; //importing  class Scanner from java util package
+public class LoopAssignment6 //creating class LoopAssignment6
+{
+    public static void main(String[] args){ //main method
+        Scanner input=new Scanner(System.in);  // creating Scanner class object to take input from user
+            
+        System.out.println("Enter your obtained marks: ");//taking input from user
+        double marks =input.nextDouble();
+        
+        // using if else if condition to check suitable condition
+        if ((marks >= 80) &&(marks <= 100)){ //if marks is between 80 and 100
+            System.out.println("Your Grade is A"); 
+        }
+        else if ((marks >= 60) &&(marks < 80)){ //if marks is between 60and 80
+            System.out.println("Your Grade is B");
+        }
+        else if ((marks >= 50) && (marks < 60)){ //if marks is between 50and 60
+            System.out.println("Your Grade is C");
+        }
+        else if ((marks >= 40) && (marks < 50)){ //if marks is between 40and 50
+            System.out.println("Your Grade is D");
+        }
+        else if ((marks >= 0) && (marks < 40)){ //if marks is less than 40
+            System.out.println("Your Grade is F");
+        }
+        else // if user input invalid marks i.e negative number or number greater than 100
+            System.out.println("Error! Please enter valid marks.");
+    }
+}
+
+
+
+
+
+
+7.
+/**
+ * This is a  description of class LoopAssignment7
+ * Its all About weather a number is even or odd for first 10 numbers
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+import java.util.Scanner; //importing  class Scanner from java util package
+
+public class LoopAssignment7 //creating class LoopAssignment7
+{
+    public static void main(String[] args){ //main method
+        
+        Scanner input= new Scanner(System.in); // creating Scanner class object to take input from user
+        //using for loop
+        for(int i=1;i<=10;i++){ //i starts from 1 and goes upto 10 increasing by 1
+            System.out.print(i+" -");
+            
+            //using if else condition to check suitable condition
+            if (i%2==0){ //if any number divided by 2 gives 0 than it prints Even
+                System.out.println("Even");
+            }
+            else{ //if the if condition is not satisfied it prints odd
+                System.out.println("Odd");
+            }
+        }
+    }
+}
+
+
+
+
+
+
+8.
+/**
+ * This is a  description of class LoopAssignment8
+ * Its all About printing even numbers of first 20 numbers 
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+public class LoopAssignment8 //creating class LoopAssignment8
+{
+    public static void main(String[] args){ //main method
+        
+        //using for loop
+        for (int i=2;i<=20;i+=2){ //i starts from 2 and goes upto 20 increasing by 2
+            System.out.println(i);
+        }
+    }
+}
+
+
+
+
+
+
+9.
+/**
+ * This is a  description of class LoopAssignment9
+ * Its all About printing the sum of first 100 natural number
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+public class LoopAssignment9 //creating class LoopAssignment9
+{
+    public static void main(String[] args){ //main method
+        int a=0,sum=0; // declaring and initiallizing variables
+        
+        //using while loop
+        while(a <=100){ //while a is equal or less than 100 the loop continues
+            sum = sum + a; 
+            a++; //a increases by 1
+        }
+        System.out.println("The sum is : "+ sum); //prints the sum 
+        
+    }
+}
+
+
+
+
+
+10.
+/**
+ * This is a  description of class LoopAssignment10
+ * Program to determine if a year is leap or not taking reference 2000 AD is a leap year
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+import java.util.Scanner; //importing  class Scanner from java util package
+public class LoopAssignment10 //creating class LoopAssignment10
+{
+    public static void main(String[] args){ //main method
+        Scanner input= new Scanner(System.in); // creating Scanner class object to take input from user 
+
+        System.out.println("Enter Year");//taking input from user
+        int year = input.nextInt();
+        
+        //using if else condition to check for suitable condition
+        //if a year is divisible by 4 but not by 100 or divisible by 400 than it is a leap year
+        if((year%4==0)||(year%400==0)){  
+            System.out.println(year+ " is a leap year");
+        }else {
+        System.out.println(year+" is not a leap year");
+        }
+    }
+}
+
+
+
+
+
+
+11.
+/**
+ * This is a  description of class LoopAssignment11
+ * Its all About taking input from user and printing whether the number is prime or not 
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+import java.util.Scanner; //importing  class Scanner from java util package
+
+public class LoopAssignment11{ //creating class LoopAssignment11
+    
+    public static void main(String[] args) { //main method
+        
+        Scanner s = new Scanner(System.in); // creating Scanner class object to take input from user
+        
+        System.out.print("Enter a number : "); //taking input from user
+        int n = s.nextInt();
+        //using if else condition to check for suitable condition
+        if (isPrime(n)) { 
+            System.out.println(n + " is a prime number");
+        } else {
+            System.out.println(n + " is not a prime number");
+        }
+    }
+    public static boolean isPrime(int n) {  //creating boolean method
+        //using boolean to check the condition
+        if (n<= 1) { //if n is less than 1 than the condition is false
+            return false;
+        }
+        //using for loop
+        for (int i = 2; i< n; i++) {
+            if (n % i == 0) {
+                return false;}
+            }
+            return true;
+        }
+    }
+
+
+
+
+
+
+12.
+/**
+ * This is a  description of class LoopAssignment12
+ * Its all About printing odd numbers s between 1 and 20 and using a continue statement to skip the even numbers
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+public class LoopAssignment12 //creating class LoopAssignment12
+{
+    public static void main(String[] args){ //main method
+        
+        //using for loop
+        for(int i=0;i<=20;i++){ //i starts from 0 and goes upto 20
+            
+            //using continue statement to skip the even numbers
+            if(i%2==0){ 
+                continue;
+            }
+            System.out.println(i); //prints the value of i
+        }
+    }
+}
+
+
+
+
+
+13.
+/**
+ * This is a  description of class LoopAssignment13
+ * Its all About p to print the Fibonacci sequence up to the first 10 terms
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+public class LoopAssignment13{ //creating class LoopAssignment13
+    
+    public static void main(String[] args){ //main method
+    int i=1;  //declaring and initillizing variable
+    int a=0;  //declaring and initillizing variable
+    int b=1;  //declaring and initillizing variable
+    int c;    //declaring variable
+    System.out.println(b); //prints b
+    
+    //using while loop
+    while (i<=10){  //i starts from 1 and goes upto 10
+        c=a + b;  
+        System.out.println(c); //prints output c
+        a=b;
+        b=c;
+        i++; //i increases by 1
+        
+    }
+    }
+}
+
+
+
+
+
+
+
+ExtraQuestion.
+/**
+ * This is a  description of class ExtraQuestion
+ * In this program input is taken from the user between 1 and 10 and shows the sum of entered numbers
+ * If the user enters a number greater than 10 and less than 1 the program exits and shows the sum of entered numbers
+ * @author (Samir Bhattarai)
+ * @version (1.0.0)
+ * Date: 2023 December 13
+ */
+import java.util.Scanner; //importing  class Scanner from java util package
+public class ExtraQuestion //creating class ExtraQuestion
+{
+    public static void main(String[] args){ //main method
+        Scanner input= new Scanner(System.in); // creating Scanner class object to take input from user
+        int i=1; //declaring and initillizing variable
+        int sum=0; //declaring and initillizing variable
+        
+        while(i<=10){  //i starts from 1 and goes upto 10
+        
+            System.out.println("Enter numbers between 1 to 10"); //taking output fron user
+            int a= input.nextInt();
+            
+            //using a break statement to exit the loop
+            if((a<1) ||(a>10)){ //if a is less than 1 and greater than 10 then the loop stops 
+                System.out.println("Error 101! You Entered invalid number"); 
+                break; 
+            }
+            
+            sum = sum + a ; 
+            
+            i++;  //i increases by 1 
+        }
+       
+        System.out.println("The sum is: "+ sum ); //prints the output sum
+    }
+
+}
+
+
+
+

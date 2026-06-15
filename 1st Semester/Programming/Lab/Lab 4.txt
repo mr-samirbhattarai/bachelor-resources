@@ -1,0 +1,54 @@
+
+public class Week4
+{
+    public static void main(String[] args){
+        String weather = "rain";
+        if(weather == "rain"){
+            System.out.println("Enjoy rain");
+        }
+        else if(weather == "sunny"){
+            System.out.println("Go for swim");
+        }
+        else if(weather == "cold"){
+            System.out.println("Sleep");
+        }else{
+            System.out.println("Enjoy");
+        }
+        
+        System.out.println("====");
+        weather = "sunny";
+        switch(weather){
+            case ("rain"):
+                System.out.println("Enjoy rain");
+                break;
+
+            case ("sunny"):
+                System.out.println("Go for swim");
+                break;
+
+            case ("cold"):
+                System.out.println("Sleep");
+                break;
+
+            default:
+                System.out.println("Enjoy");
+                break;
+        }
+        
+        
+        int a = 15;
+        
+        switch(a/10){
+            // 1
+            case 0:
+                System.out.println("Smaller than 10");
+                break;
+            default:
+                System.out.println("greater or eqaul to 10");
+                break;
+        }
+        
+        
+
+    }
+}

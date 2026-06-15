@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class Week4
+{
+    public static void main(String[] args){
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Please enter the weather (rain, sunny)");
+        String weather = scanner.nextLine();
+
+        System.out.println("Please enter the availability (free, busy)");
+        String available = scanner.nextLine();
+
+        if(weather.equals("rain") && available.equals("free")){
+            System.out.println("Enjoy");
+        }else if(weather.equals("rain") && available.equals("busy")){
+            System.out.println("Work");
+        }else{
+            System.out.println("Other Option");
+        }
+    }
+}

@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=LoopAssignment12
+comment0.text=\r\n\ This\ is\ a\ \ description\ of\ class\ LoopAssignment12\ \r\n\ Its\ all\ About\ printing\ odd\ numbers\ s\ between\ 1\ and\ 20\ and\ using\ a\ continue\ statement\ to\ skip\ the\ even\ numbers\r\n\ @author\ (Samir\ Bhattarai)\r\n\ @version\ (1.0.0)\r\n\ Date\:\ 2023\ December\ 13\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

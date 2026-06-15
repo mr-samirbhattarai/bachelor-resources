@@ -1,0 +1,7 @@
+Each Group are required to select the one project and one document representing thier project. We only need one and only one project and document from a group, so plan accordingly.
+
+Please note that students are not allowed to use:
+	1. Bootstrap
+	2. Jquery
+	3. Media query
+	4. Ajax
